@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+.venv/
+RB_students_CV_2026.zip
+outputs/
